@@ -4,7 +4,7 @@
 * PLL locks
 * XTAL (Crystal) starts
 * XTAL_RDY and PLL_LD sets
-2.Usb start
+2. Usb start
 * Usb chip starts
 * Host enumeration
 * Usb chip is ready
